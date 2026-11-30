@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment and secrets
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Node / Python local tooling (if used for preview or linting)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
