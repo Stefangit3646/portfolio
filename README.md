@@ -95,7 +95,7 @@ npx serve .
 Search for `<!-- EDITABLE:` comments in `index.html` to quickly replace every placeholder:
 
 1. **Identity & Metadata (`index.html`):**
-   - Replace `[Your Full Name]`, `[Your University Name]`, `[Your City, Country]`, and `your.email@example.com`.
+   - Replace `[Your University Name]`, `[Your City, Country]`, and `your.email@example.com`.
    - Update `<title>`, `<meta name="description">`, and Open Graph tags.
 2. **External Profile Links (`index.html`):**
    - Update the GitHub (`https://github.com`) and LinkedIn (`https://www.linkedin.com`) URLs in the Hero and Contact sections.
@@ -188,7 +188,7 @@ This guarantees stylesheets, scripts, images, favicons, and resume downloads res
 
 ## Author
 
-- **Name:** `[Your Full Name]`
+- **Name:** JJ STEFANEO
 - **Education:** Computer Science & Engineering Undergraduate (2024–2028)
 - **Graduate Goal:** Master's in Artificial Intelligence (Singapore)
 - **Email:** `your.email@example.com`
