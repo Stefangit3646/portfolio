@@ -95,10 +95,10 @@ npx serve .
 Search for `<!-- EDITABLE:` comments in `index.html` to quickly replace every placeholder:
 
 1. **Identity & Metadata (`index.html`):**
-   - Replace `[Your University Name]`, `[Your City, Country]`, and `your.email@example.com`.
+   - Update your university, location, and contact details in `index.html` when needed.
    - Update `<title>`, `<meta name="description">`, and Open Graph tags.
 2. **External Profile Links (`index.html`):**
-   - Update the GitHub (`https://github.com`) and LinkedIn (`https://www.linkedin.com`) URLs in the Hero and Contact sections.
+   - Update the GitHub (`https://github.com/stefaneojohn`) and LinkedIn (`https://www.linkedin.com/in/stefaneoaroan`) URLs in the Hero and Contact sections.
 3. **Projects (`index.html`):**
    - Update each project's `GitHub · Add Repo` link with your real repository URL.
    - When a project finishes and is deployed, update the `In Progress` status badge and replace `<span class="project-link project-link--pending">Live Demo · In Progress</span>` with a live `<a href="...">Live Demo</a>` link.
@@ -190,10 +190,12 @@ This guarantees stylesheets, scripts, images, favicons, and resume downloads res
 
 - **Name:** JJ STEFANEO
 - **Education:** Computer Science & Engineering Undergraduate (2024–2028)
+- **Institution:** Jeppiaar Institute Of Technology
+- **Location:** Chennai
 - **Graduate Goal:** Master's in Artificial Intelligence
-- **Email:** `your.email@example.com`
-- **GitHub:** `https://github.com/[your-username]`
-- **LinkedIn:** `https://www.linkedin.com/in/[your-handle]`
+- **Email:** `stefaneojohn46@gmail.com`
+- **GitHub:** `https://github.com/stefaneojohn`
+- **LinkedIn:** `https://www.linkedin.com/in/stefaneoaroan`
 
 ---
 
