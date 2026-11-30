@@ -1,6 +1,6 @@
-# AI Engineer Personal Portfolio
+# Software, AI/ML & Data Science Portfolio
 
-A minimal, academic-grade personal portfolio website built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for a Computer Science & Engineering undergraduate (2024–2028) preparing for a Master's degree in Artificial Intelligence.
+A personal portfolio website built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for a Computer Science and Engineering student seeking software development, AI/ML, or data science internships.
 
 Designed for clarity, accessibility, zero framework overhead, and effortless deployment on **GitHub Pages** from the `main` branch root.
 
@@ -8,7 +8,7 @@ Designed for clarity, accessibility, zero framework overhead, and effortless dep
 
 ## Overview
 
-This portfolio presents your academic background, technical stack across 8 AI/software categories, ongoing AI engineering projects, research interests, timeline, editable milestones, downloadable resume, and direct `mailto:` contact workflow—without exaggerations, fabricated metrics, or third-party dependencies.
+This portfolio presents education, verified skills and academic projects, a conference paper presentation, certifications, competition entries, the downloadable resume, and direct email and phone contact details.
 
 ## Features
 
@@ -16,13 +16,13 @@ This portfolio presents your academic background, technical stack across 8 AI/so
 - **Sticky Responsive Navbar:** Single semantic navigation tree that measures available header width dynamically with `ResizeObserver`, collapses cleanly into an accessible mobile menu, highlights the active section (`aria-current="location"`), and supports `Escape` and outside-click dismissal.
 - **Complete 11-Section Portfolio Structure:**
   1. Sticky Responsive Navbar
-  2. Hero (Editable Name, Title, Introduction, Profile Photo, Contact, Resume, GitHub & LinkedIn links)
-  3. About (CSE 2024–2028, Academic Goals & M.Sc. AI Aspiration)
-  4. Skills (Programming, Mathematics, Machine Learning, Deep Learning, Generative AI, Web Development, Databases, Developer Tools)
-  5. Featured Projects with Domain Filter (`AI Study Assistant`, `GovFactAI`, `ML Prediction Platform`, `Computer Vision System`, `Agentic AI Research Assistant` — honestly marked `In Progress`)
-  6. Research Interests (LLMs, NLP, Deep Learning, Agentic AI, Responsible AI)
-  7. Education & Experience Timeline (with editable research/internship placeholders)
-  8. Achievements, Certifications & Hackathons (editable placeholders)
+  2. Hero (Internship focus, contact, resume, GitHub & LinkedIn links)
+  3. About (Jeppiaar Institute of Technology, Chennai, CGPA, languages, hometown)
+  4. Skills (Programming, Computer Science, Machine Learning, data libraries, Generative AI, web development, databases, developer tools)
+  5. Academic Projects (Generative AI student assistant and student performance prediction)
+  6. Areas of Interest (Generative AI, NLP, applied ML, data science, software development)
+  7. Education & Research Presentation Timeline
+  8. Conference Presentation, Certifications & Competition Entries
   9. Resume Section with Downloadable PDF (`assets/resume.pdf`)
   10. Contact Section (`mailto:` link + accessible copy-to-clipboard button)
   11. Footer with Dynamic Copyright Year & Back-to-Top Button
@@ -55,7 +55,7 @@ ai-engineer-portfolio/
 ├── .nojekyll           # Disables Jekyll processing for direct static serving on GitHub Pages
 └── assets/
     ├── profile.jpg     # Starter portrait placeholder (replace with your photo)
-    ├── resume.pdf      # Starter resume PDF template (replace with your actual CV)
+    ├── resume.pdf      # Current downloadable resume
     └── favicon.ico     # Multi-size browser tab icon
 ```
 
@@ -92,21 +92,12 @@ npx serve .
 
 ## Customizing Your Details
 
-Search for `<!-- EDITABLE:` comments in `index.html` to quickly replace every placeholder:
-
-1. **Identity & Metadata (`index.html`):**
-   - Update your university, location, and contact details in `index.html` when needed.
-   - Update `<title>`, `<meta name="description">`, and Open Graph tags.
-2. **External Profile Links (`index.html`):**
-   - Update the GitHub (`https://github.com/stefaneojohn`) and LinkedIn (`https://www.linkedin.com/in/stefaneoaroan`) URLs in the Hero and Contact sections.
-3. **Projects (`index.html`):**
-   - Update each project's `GitHub · Add Repo` link with your real repository URL.
-   - When a project finishes and is deployed, update the `In Progress` status badge and replace `<span class="project-link project-link--pending">Live Demo · In Progress</span>` with a live `<a href="...">Live Demo</a>` link.
-4. **Timeline & Achievements (`index.html`):**
-   - Replace the `[Start Date – End Date]` experience slots and the Achievements / Certifications / Hackathons placeholders with your verified credentials.
-5. **Visual & PDF Assets (`assets/`):**
-   - Replace `assets/profile.jpg` with your own high-resolution portrait (recommended `800×880` px or `1:1` / `10:11` ratio) and update the `alt` attribute in `index.html`.
-   - Replace `assets/resume.pdf` with your exported CV PDF.
+1. **Identity & Metadata (`index.html`):** Update your profile, contact details, `<title>`, description, and Open Graph metadata as needed.
+2. **External Profiles:** GitHub and LinkedIn profile URLs are shown in the Hero and Contact sections.
+3. **Projects and Achievements:** Keep project summaries, skills, certifications, and competition details aligned with your completed work.
+4. **Visual & PDF Assets (`assets/`):**
+   - Replace `assets/profile.jpg` with your own portrait and update the `alt` attribute in `index.html`.
+   - Replace `assets/resume.pdf` with your latest resume PDF.
    - Optionally replace `assets/favicon.ico` with a custom brand icon.
 
 ---
@@ -189,11 +180,11 @@ This guarantees stylesheets, scripts, images, favicons, and resume downloads res
 ## Author
 
 - **Name:** JJ STEFANEO
-- **Education:** Computer Science & Engineering Undergraduate (2024–2028)
-- **Institution:** Jeppiaar Institute Of Technology
-- **Location:** Chennai
-- **Graduate Goal:** Master's in Artificial Intelligence
+- **Education:** B.E. Computer Science and Engineering (2024–2028), CGPA 8.25
+- **Institution:** Jeppiaar Institute of Technology
+- **Location:** Chennai, Tamil Nadu
 - **Email:** `stefaneojohn46@gmail.com`
+- **Phone:** `+91 6374705198`
 - **GitHub:** `https://github.com/stefaneojohn`
 - **LinkedIn:** `https://www.linkedin.com/in/stefaneoaroan`
 
