@@ -1,6 +1,6 @@
 # AI Engineer Personal Portfolio
 
-A minimal, academic-grade personal portfolio website built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for a Computer Science & Engineering undergraduate (2024–2028) preparing for a Master's degree in Artificial Intelligence in Singapore.
+A minimal, academic-grade personal portfolio website built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for a Computer Science & Engineering undergraduate (2024–2028) preparing for a Master's degree in Artificial Intelligence.
 
 Designed for clarity, accessibility, zero framework overhead, and effortless deployment on **GitHub Pages** from the `main` branch root.
 
@@ -17,7 +17,7 @@ This portfolio presents your academic background, technical stack across 8 AI/so
 - **Complete 11-Section Portfolio Structure:**
   1. Sticky Responsive Navbar
   2. Hero (Editable Name, Title, Introduction, Profile Photo, Contact, Resume, GitHub & LinkedIn links)
-  3. About (CSE 2024–2028, Academic Goals & Singapore M.Sc. AI Aspiration)
+  3. About (CSE 2024–2028, Academic Goals & M.Sc. AI Aspiration)
   4. Skills (Programming, Mathematics, Machine Learning, Deep Learning, Generative AI, Web Development, Databases, Developer Tools)
   5. Featured Projects with Domain Filter (`AI Study Assistant`, `GovFactAI`, `ML Prediction Platform`, `Computer Vision System`, `Agentic AI Research Assistant` — honestly marked `In Progress`)
   6. Research Interests (LLMs, NLP, Deep Learning, Agentic AI, Responsible AI)
@@ -190,7 +190,7 @@ This guarantees stylesheets, scripts, images, favicons, and resume downloads res
 
 - **Name:** JJ STEFANEO
 - **Education:** Computer Science & Engineering Undergraduate (2024–2028)
-- **Graduate Goal:** Master's in Artificial Intelligence (Singapore)
+- **Graduate Goal:** Master's in Artificial Intelligence
 - **Email:** `your.email@example.com`
 - **GitHub:** `https://github.com/[your-username]`
 - **LinkedIn:** `https://www.linkedin.com/in/[your-handle]`
