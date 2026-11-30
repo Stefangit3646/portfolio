@@ -1,766 +1,286 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- EDITABLE: Update your name, portfolio description, and site metadata -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JJ STEFANEO — Software Development, AI/ML &amp; Data Science Intern</title>
-  <meta name="description" content="Portfolio of JJ STEFANEO, a third-year Computer Science and Engineering student with experience in Python, Generative AI, machine learning, and data science. Seeking an internship.">
-  <meta name="keywords" content="Software Development Intern, AI ML Intern, Data Science Intern, Python, Generative AI, Machine Learning, Portfolio">
+  <meta name="description" content="JJ STEFANEO is a third-year Computer Science and Engineering student seeking software development, AI/ML, or data science internships.">
   <meta name="author" content="JJ STEFANEO">
-  <meta name="theme-color" content="#0F172A">
-
-  <!-- Open Graph / Social Sharing -->
+  <meta name="theme-color" content="#111111">
   <meta property="og:title" content="JJ STEFANEO — Software Development, AI/ML &amp; Data Science Intern">
-  <meta property="og:description" content="Third-year Computer Science and Engineering student with hands-on Generative AI and machine learning projects, seeking an internship.">
+  <meta property="og:description" content="Third-year Computer Science and Engineering student with academic projects in Generative AI and machine learning.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/profile.jpg">
-
+  <meta property="og:image" content="images/intro-bg.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="JJ STEFANEO — Software Development, AI/ML &amp; Data Science Intern">
-  <meta name="twitter:description" content="Third-year Computer Science and Engineering student seeking software development, AI/ML, or data science internship opportunities.">
+  <meta name="twitter:title" content="JJ STEFANEO — Internship Portfolio">
+  <meta name="twitter:description" content="Seeking software development, AI/ML, or data science internship opportunities.">
 
-  <!-- Relative asset path for root & GitHub Pages subdirectory compatibility -->
+  <script>
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js');
+  </script>
   <link rel="icon" href="assets/favicon.ico" sizes="any">
-
-  <!-- Typography: Inter, Source Serif 4, JetBrains Mono (with system fallbacks) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="css/vendor.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/portfolio.css">
 </head>
-<body>
+
+<body id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- 1. Sticky Responsive Navbar -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="site-brand" href="#top" aria-label="Home — JJ STEFANEO">
-        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <rect x="1" y="1" width="26" height="26" rx="7" fill="#0F172A" stroke="#2563EB" stroke-width="1.5"/>
-          <circle cx="9.5" cy="18.5" r="2" fill="#93C5FD"/>
-          <circle cx="14" cy="9.5" r="2" fill="#FFFFFF"/>
-          <circle cx="18.5" cy="18.5" r="2" fill="#93C5FD"/>
-          <path d="M10.4 16.7L13.1 11.3M17.6 16.7L14.9 11.3M11.5 18.5H16.5" stroke="#60A5FA" stroke-width="1.4" stroke-linecap="round"/>
-        </svg>
-        <span class="brand-text">
-          <span class="brand-name">JJ STEFANEO</span>
-          <span class="brand-sub">Software &amp; AI/ML Portfolio</span>
-        </span>
-      </a>
+  <div id="preloader" aria-hidden="true">
+    <div id="loader" class="dots-fade"><div></div><div></div><div></div></div>
+  </div>
 
-      <nav class="site-nav" aria-label="Primary navigation">
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="primary-menu"
-          aria-label="Open navigation menu"
-        >
-          <svg class="menu-icon menu-icon--open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="6" x2="20" y2="6"/>
-            <line x1="4" y1="12" x2="20" y2="12"/>
-            <line x1="4" y1="18" x2="20" y2="18"/>
-          </svg>
-          <svg class="menu-icon menu-icon--close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="6" y1="6" x2="18" y2="18"/>
-            <line x1="18" y1="6" x2="6" y2="18"/>
-          </svg>
-          <span class="menu-toggle-label">Menu</span>
-        </button>
+  <div id="page" class="s-pagewrap">
+    <header class="s-header">
+      <div class="row s-header__inner">
+        <div class="s-header__block">
+          <div class="s-header__logo">
+            <a class="logo" href="#intro" aria-label="JJ STEFANEO home">
+              <span class="logo-text">JJ STEFANEO</span>
+            </a>
+          </div>
+          <button class="s-header__menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><span>Menu</span></button>
+        </div>
 
-        <ul id="primary-menu" class="nav-list">
-          <li><a class="nav-link" href="#about">About</a></li>
-          <li><a class="nav-link" href="#skills">Skills</a></li>
-          <li><a class="nav-link" href="#projects">Projects</a></li>
-          <li><a class="nav-link" href="#research">Interests</a></li>
-          <li><a class="nav-link" href="#timeline">Timeline</a></li>
-          <li><a class="nav-link" href="#achievements">Achievements</a></li>
-          <li><a class="nav-link" href="#resume">Resume</a></li>
-          <li><a class="nav-link nav-link--cta" href="#contact">Contact</a></li>
+        <nav class="s-header__nav" id="nav" aria-label="Primary navigation">
+          <ul class="s-header__menu-links">
+            <li class="current"><a class="smoothscroll" href="#intro">Intro</a></li>
+            <li><a class="smoothscroll" href="#about">About</a></li>
+            <li><a class="smoothscroll" href="#works">Projects</a></li>
+            <li><a class="smoothscroll" href="#credentials">Credentials</a></li>
+            <li><a class="smoothscroll" href="#footer">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="intro" class="s-intro target-section">
+        <div class="row s-intro__content width-sixteen-col">
+          <div class="column lg-12 s-intro__content-inner grid-block grid-16">
+            <div class="s-intro__content-text">
+              <div class="s-intro__content-pretitle text-pretitle">Third-year CSE student · Open to internships</div>
+              <h1 class="s-intro__content-title">
+                JJ STEFANEO<br>
+                Software Development,<br>
+                AI/ML &amp; Data Science
+              </h1>
+              <p class="s-intro__summary">
+                B.E. Computer Science and Engineering student at Jeppiaar Institute of Technology with a CGPA of 8.25. Building Python applications in Generative AI and machine learning, and seeking an internship to apply these skills to real-world engineering problems.
+              </p>
+              <div class="s-intro__content-btns">
+                <a class="smoothscroll btn" href="#about">More About Me</a>
+                <a class="btn btn--stroke" href="assets/resume.pdf" download="Stefaneo_Resume.pdf">Download Resume</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="s-intro__social social-list" aria-label="Profile links">
+          <li><a href="https://github.com/stefaneojohn" target="_blank" rel="noopener noreferrer"><span>GitHub</span></a></li>
+          <li><a href="https://www.linkedin.com/in/stefaneoaroan" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span></a></li>
+          <li><a href="mailto:stefaneojohn46@gmail.com"><span>Email</span></a></li>
         </ul>
-      </nav>
-    </div>
-  </header>
 
-  <main id="main-content">
-    <!-- 2. Hero Section -->
-    <section id="hero" class="hero section">
-      <div class="container hero-grid">
-        <div class="hero-content" data-reveal>
-          <p class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            THIRD-YEAR CSE STUDENT &middot; OPEN TO INTERNSHIPS
-          </p>
+        <div class="s-intro__content-media">
+          <img src="images/intro-bg.jpg" alt="" fetchpriority="high">
+        </div>
 
-          <h1 class="hero-title">
-            JJ STEFANEO
-            <span class="hero-subtitle">Software Development · AI/ML · Data Science</span>
-          </h1>
+        <div class="s-intro__scroll-down">
+          <a href="#about" class="smoothscroll" aria-label="Scroll to About">
+            <div class="scroll-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M11.178 19.569a.998.998 0 0 0 1.644 0l9-13A.999.999 0 0 0 21 5H3a1.002 1.002 0 0 0-.822 1.569l9 13z"/></svg>
+            </div>
+            <span class="scroll-text u-screen-reader-text">Scroll down</span>
+          </a>
+        </div>
+      </section>
 
-          <!-- EDITABLE: Tailor this introduction to reflect your focus -->
-          <p class="hero-lead">
-            Third-year Computer Science and Engineering student with a CGPA of 8.25 and hands-on experience building Generative AI and machine learning applications in Python. Seeking a software development, AI/ML, or data science internship.
-          </p>
+      <section id="about" class="s-about target-section">
+        <div class="row s-about__content">
+          <div class="column xl-12">
+            <div class="section-header" data-num="01">
+              <h2 class="text-display-title">About Me.</h2>
+            </div>
 
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">
-              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="4" width="20" height="16" rx="2"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-              </svg>
-              Contact Me
-            </a>
+            <p class="attention-getter">
+              I am a third-year Computer Science and Engineering student with a strong foundation in data structures, algorithms, and object-oriented programming. My hands-on work spans Generative AI and machine learning applications in Python, from data preparation and model training to prompt engineering and AI API integration.
+            </p>
+            <p class="attention-getter">
+              I presented a research paper at an international conference and have completed certified training in Python, space technology, entrepreneurship, and applied AI. I am seeking a software development, AI/ML, or data science internship.
+            </p>
 
-            <a class="btn btn-secondary" href="assets/resume.pdf" download="Stefaneo_Resume.pdf">
-              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              Download Resume
-            </a>
+            <div class="grid-list-items s-about__blocks">
+              <div class="grid-list-items__item s-about__block">
+                <h3 class="s-about__block-title">Education</h3>
+                <ul class="s-about__list">
+                  <li>B.E. Computer Science and Engineering<span>Jeppiaar Institute of Technology · 2024–2028 · CGPA 8.25</span></li>
+                  <li>Higher Secondary Certificate<span>St. Teresa’s Matric. Hr. Sec. School · 69%</span></li>
+                  <li>Secondary School Leaving Certificate<span>St. Teresa’s Matric. Hr. Sec. School · 75%</span></li>
+                </ul>
+              </div>
 
-            <a class="btn btn-ghost" href="https://github.com/stefaneojohn" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
-                <path d="M9 18c-4.51 2-5-2-7-2"/>
-              </svg>
-              GitHub
-            </a>
+              <div class="grid-list-items__item s-about__block">
+                <h3 class="s-about__block-title">Technical Skills</h3>
+                <ul class="s-about__list">
+                  <li>Programming<span>Python, Java, C, C++, JavaScript</span></li>
+                  <li>AI &amp; Machine Learning<span>Generative AI, LLMs, NLP, prompt engineering, supervised learning</span></li>
+                  <li>Data &amp; Web<span>SQL, Pandas, NumPy, Scikit-learn, HTML, CSS</span></li>
+                  <li>Core Concepts &amp; Tools<span>Data structures, algorithms, OOP, DBMS, Git, GitHub</span></li>
+                </ul>
+              </div>
 
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/stefaneoaroan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                <rect x="2" y="9" width="4" height="12"/>
-                <circle cx="4" cy="4" r="2"/>
-              </svg>
-              LinkedIn
-            </a>
+              <div class="grid-list-items__item s-about__block">
+                <h3 class="s-about__block-title">Additional Details</h3>
+                <ul class="s-about__list">
+                  <li>Based in<span>Chennai, Tamil Nadu</span></li>
+                  <li>Hometown<span>Kanyakumari, Tamil Nadu</span></li>
+                  <li>Languages<span>English, Tamil</span></li>
+                  <li>Internship interests<span>Software Development · AI/ML · Data Science</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="s-works target-section">
+        <div class="row">
+          <div class="column xl-12">
+            <div class="section-header" data-num="02">
+              <h2 class="text-display-title">Academic Projects.</h2>
+              <p class="section-intro">Selected Generative AI and machine learning work.</p>
+            </div>
           </div>
         </div>
 
-        <figure class="hero-media" data-reveal>
-          <div class="portrait-frame">
-            <!-- EDITABLE: Replace assets/profile.jpg with your own photograph and update the alt text -->
-            <img
-              src="assets/profile.jpg"
-              alt="Profile portrait placeholder for JJ STEFANEO, Computer Science and Engineering student"
-              width="400"
-              height="440"
-              fetchpriority="high"
-              decoding="async"
-            >
+        <div class="row portfolio-projects">
+          <article class="column portfolio-project">
+            <p class="portfolio-project__type">Generative AI · NLP</p>
+            <h3>GenAI-Powered Intelligent Student Assistant</h3>
+            <p>Developed a conversational assistant for academic queries using Generative AI and Large Language Model concepts. Designed it to interpret natural-language questions and return context-aware responses through a user-friendly interface. Applied prompt engineering and integrated AI APIs.</p>
+            <ul class="portfolio-tags" aria-label="Technologies used">
+              <li>Python</li><li>LLM APIs</li><li>NLP</li><li>Prompt Engineering</li>
+            </ul>
+          </article>
+
+          <article class="column portfolio-project">
+            <p class="portfolio-project__type">Machine Learning · Data Science</p>
+            <h3>Machine Learning-Based Student Performance Prediction</h3>
+            <p>Built a model to analyze academic data and predict student performance. Performed data cleaning and exploratory analysis, compared supervised learning algorithms, and evaluated results with accuracy and error metrics.</p>
+            <ul class="portfolio-tags" aria-label="Technologies used">
+              <li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="credentials" class="s-about target-section">
+        <div class="row s-about__content">
+          <div class="column xl-12">
+            <div class="section-header" data-num="03">
+              <h2 class="text-display-title">Credentials &amp; Milestones.</h2>
+            </div>
+
+            <div class="grid-list-items s-about__blocks">
+              <div class="grid-list-items__item s-about__block">
+                <h3 class="s-about__block-title">Research Presentation</h3>
+                <ul class="s-about__list">
+                  <li>Automated File Organisation and Categorization System Using Extension-Based Subfolder Structuring<span>Presented at ICMIC-2024, Siddhartha Institute of Technology and Sciences, Hyderabad · November 2024 · ISBN 978-81-963764-7-5</span></li>
+                </ul>
+              </div>
+
+              <div class="grid-list-items__item s-about__block">
+                <h3 class="s-about__block-title">Certifications &amp; Training</h3>
+                <ul class="s-about__list">
+                  <li>Python Programming (3 courses)<span>Infosys Springboard · Fundamentals, Strings, and Python Programming with Projects · 2025</span></li>
+                  <li>Space Science and Technology Awareness Training<span>ISRO / IIRS · 19.5 hours · 2025</span></li>
+                  <li>Ignite for Entrepreneurs – India<span>Wadhwani Foundation · 42 hours · 2026</span></li>
+                  <li>Claude 101<span>Anthropic Education · 2026</span></li>
+                </ul>
+              </div>
+
+              <div class="grid-list-items__item s-about__block">
+                <h3 class="s-about__block-title">Hackathons &amp; Competitions</h3>
+                <ul class="s-about__list">
+                  <li>Smart India Hackathon 2026<span>Hackathon / AI challenge · 2026</span></li>
+                  <li>MSME<span>Kaggle competition</span></li>
+                </ul>
+              </div>
+            </div>
           </div>
-          <figcaption class="portrait-meta">
-            <dl class="meta-list">
-              <div class="meta-item">
-                <dt>Degree</dt>
-                <dd>B.E. Computer Science &amp; Engineering</dd>
-              </div>
-              <div class="meta-item">
-                <dt>CGPA</dt>
-                <dd>8.25 &middot; Third Year</dd>
-              </div>
-              <div class="meta-item">
-                <dt>Based In</dt>
-                <dd>Chennai, Tamil Nadu</dd>
-              </div>
-            </dl>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 3. About Section -->
-    <section id="about" class="section section--tinted">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="section-kicker">01 &middot; Profile</p>
-          <h2 class="section-title">About Me</h2>
-          <p class="section-intro">
-          Computer Science and Engineering student building practical software, Generative AI, and machine learning applications.
-          </p>
-        </header>
-
-        <div class="about-grid">
-          <div class="about-narrative card" data-reveal>
-            <h3>Academic Foundation &amp; Direction</h3>
-            <p>
-              I am a third-year B.E. Computer Science and Engineering student at <strong>Jeppiaar Institute of Technology</strong> in Chennai, with a CGPA of 8.25.
-            </p>
-            <p>
-              I have hands-on experience across Python application development, data preprocessing and model training, prompt engineering, and AI API integration. I am seeking a software development, AI/ML, or data science internship where I can contribute to practical engineering work.
-            </p>
-            <p>
-              I presented research on an automated file organisation and categorization system at ICMIC-2024. I have also completed training in Python programming, space science and technology, entrepreneurship, and Generative AI.
-            </p>
-          </div>
-
-          <aside class="about-facts card" aria-label="Academic summary" data-reveal>
-            <h3>Academic Snapshot</h3>
-            <dl class="facts-list">
-              <div class="fact-row">
-                <dt>Program</dt>
-                <dd>B.E. Computer Science &amp; Engineering</dd>
-              </div>
-              <div class="fact-row">
-                <dt>Study Period</dt>
-                <dd>2024 – 2028 &middot; Third Year</dd>
-              </div>
-              <div class="fact-row">
-                <dt>Institution</dt>
-                <dd>Jeppiaar Institute of Technology</dd>
-              </div>
-              <div class="fact-row">
-                <dt>Location</dt>
-                <dd>Chennai, Tamil Nadu</dd>
-              </div>
-              <div class="fact-row">
-                <dt>CGPA</dt>
-                <dd>8.25</dd>
-              </div>
-              <div class="fact-row">
-                <dt>Languages</dt>
-                <dd>English, Tamil</dd>
-              </div>
-              <div class="fact-row">
-                <dt>Hometown</dt>
-                <dd>Kanyakumari, Tamil Nadu</dd>
-              </div>
-            </dl>
-          </aside>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- 4. Skills Section -->
-    <section id="skills" class="section">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="section-kicker">02 &middot; Capabilities</p>
-          <h2 class="section-title">Technical Skills</h2>
-          <p class="section-intro">
-            Skills and tools reflected in my coursework, projects, and training.
-          </p>
-        </header>
-
-        <div class="skills-grid">
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              </span>
-              <h3>Programming</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">Python</li>
-              <li class="tag">Java</li>
-              <li class="tag">C</li>
-              <li class="tag">C++</li>
-              <li class="tag">JavaScript</li>
-            </ul>
-          </article>
-
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M4 15c2-6 5-10 8-10s6 4 8 10"/><circle cx="12" cy="5" r="1.5"/></svg>
-              </span>
-              <h3>Computer Science Fundamentals</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">Data Structures</li>
-              <li class="tag">Algorithms</li>
-              <li class="tag">Object-Oriented Programming</li>
-              <li class="tag">DBMS</li>
-            </ul>
-          </article>
-
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 4 4 5-6"/></svg>
-              </span>
-              <h3>Machine Learning</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">Data Preprocessing</li>
-              <li class="tag">Data Cleaning</li>
-              <li class="tag">Exploratory Data Analysis</li>
-              <li class="tag">Supervised Model Training</li>
-              <li class="tag">Model Evaluation</li>
-            </ul>
-          </article>
-
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M8 7l8 4M8 17l8-4"/></svg>
-              </span>
-              <h3>Data &amp; ML Libraries</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">Pandas</li>
-              <li class="tag">NumPy</li>
-              <li class="tag">Scikit-learn</li>
-              <li class="tag">SQL</li>
-            </ul>
-          </article>
-
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M5 17l.9 2.1L8 20l-2.1.9L5 23l-.9-2.1L2 20l2.1-.9z"/></svg>
-              </span>
-              <h3>Generative AI</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">Large Language Models</li>
-              <li class="tag">Natural Language Processing</li>
-              <li class="tag">Prompt Engineering</li>
-              <li class="tag">AI API Integration</li>
-            </ul>
-          </article>
-
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
-              </span>
-              <h3>Web Development</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">HTML</li>
-              <li class="tag">CSS</li>
-              <li class="tag">JavaScript</li>
-            </ul>
-          </article>
-
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
-              </span>
-              <h3>Databases</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">SQL</li>
-              <li class="tag">Database Management Systems</li>
-            </ul>
-          </article>
-
-          <article class="skill-card card" data-reveal>
-            <div class="skill-card-head">
-              <span class="icon-badge" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-              </span>
-              <h3>Developer Tools</h3>
-            </div>
-            <ul class="tag-list">
-              <li class="tag">Git</li>
-              <li class="tag">GitHub</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Featured Projects Section -->
-    <section id="projects" class="section section--tinted">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="section-kicker">03 &middot; Engineering Work</p>
-          <h2 class="section-title">Featured Projects</h2>
-          <p class="section-intro">
-            Academic projects in Generative AI and applied machine learning.
-          </p>
-        </header>
-
-        <div class="filter-bar" role="group" aria-label="Filter projects by domain" data-reveal>
-          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Projects (2)</button>
-          <button class="filter-btn" type="button" data-filter="genai" aria-pressed="false">Generative AI</button>
-          <button class="filter-btn" type="button" data-filter="ml" aria-pressed="false">Machine Learning</button>
-          <span class="sr-only" id="filter-status" aria-live="polite">Showing all 2 projects.</span>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Project 1: Generative AI student assistant -->
-          <article class="project-card card" data-category="genai" data-reveal>
-            <div class="project-top">
-              <span class="status-badge">Academic Project</span>
-              <span class="project-domain">Generative AI &middot; NLP</span>
-            </div>
-            <h3 class="project-title">GenAI-Powered Intelligent Student Assistant</h3>
-            <p class="project-desc">
-              Built a conversational student assistant that interprets natural-language academic questions and returns context-aware AI-generated responses through an interactive interface. Applied prompt engineering and integrated AI APIs.
-            </p>
-            <ul class="tag-list" aria-label="Technologies used">
-              <li class="tag">Python</li>
-              <li class="tag">LLM APIs</li>
-              <li class="tag">NLP</li>
-              <li class="tag">Prompt Engineering</li>
-            </ul>
-            <div class="project-links">
-              <span class="project-link project-link--pending">Project details in resume</span>
-            </div>
-          </article>
-
-          <!-- Project 2: Student performance prediction -->
-          <article class="project-card card" data-category="ml" data-reveal>
-            <div class="project-top">
-              <span class="status-badge">Academic Project</span>
-              <span class="project-domain">Machine Learning &middot; Data Science</span>
-            </div>
-            <h3 class="project-title">Machine Learning-Based Student Performance Prediction</h3>
-            <p class="project-desc">
-              Built a model to analyze academic data and predict student performance. Cleaned and explored data, compared supervised learning algorithms, and evaluated results using accuracy and error metrics.
-            </p>
-            <ul class="tag-list" aria-label="Technologies used">
-              <li class="tag">Python</li>
-              <li class="tag">Pandas</li>
-              <li class="tag">NumPy</li>
-              <li class="tag">Scikit-learn</li>
-              <li class="tag">Supervised Learning</li>
-            </ul>
-            <div class="project-links">
-              <span class="project-link project-link--pending">Project details in resume</span>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Research Interests Section -->
-    <section id="research" class="section">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="section-kicker">04 &middot; Areas of Interest</p>
-          <h2 class="section-title">Areas of Interest</h2>
-          <p class="section-intro">
-          Areas I have explored through my academic projects and ongoing engineering studies.
-          </p>
-        </header>
-
-        <div class="research-grid">
-          <article class="research-card card" data-reveal>
-            <span class="research-index" aria-hidden="true">01</span>
-            <h3>Generative AI &amp; LLMs</h3>
-            <p>
-              Building conversational applications with large language models, AI APIs, and prompt engineering.
-            </p>
-          </article>
-
-          <article class="research-card card" data-reveal>
-            <span class="research-index" aria-hidden="true">02</span>
-            <h3>Natural Language Processing</h3>
-            <p>
-              Interested in practical NLP systems that understand natural-language input and provide useful responses.
-            </p>
-          </article>
-
-          <article class="research-card card" data-reveal>
-            <span class="research-index" aria-hidden="true">03</span>
-            <h3>Applied Machine Learning</h3>
-            <p>
-              Exploring data preparation, supervised learning, model comparison, and evaluation for prediction tasks.
-            </p>
-          </article>
-
-          <article class="research-card card" data-reveal>
-            <span class="research-index" aria-hidden="true">04</span>
-            <h3>Data Science</h3>
-            <p>
-              Using Python data tools to clean, explore, and analyze datasets for machine learning applications.
-            </p>
-          </article>
-
-          <article class="research-card card" data-reveal>
-            <span class="research-index" aria-hidden="true">05</span>
-            <h3>Software Development</h3>
-            <p>
-              Strengthening programming fundamentals and building user-facing applications that solve practical problems.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Education & Experience Timeline -->
-    <section id="timeline" class="section section--tinted">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="section-kicker">05 &middot; Trajectory</p>
-          <h2 class="section-title">Education &amp; Experience</h2>
-          <p class="section-intro">
-            Education and research presentation experience.
-          </p>
-        </header>
-
-        <ol class="timeline">
-          <li class="timeline-item" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <article class="timeline-card card">
-              <div class="timeline-head">
-                <span class="timeline-period">November 2024</span>
-                <span class="status-badge">Presented</span>
-              </div>
-              <h3>ICMIC-2024 International Conference</h3>
-              <p class="timeline-org">Siddhartha Institute of Technology and Sciences · Hyderabad</p>
-              <p class="timeline-body">
-                Presented the research paper “Automated File Organisation and Categorization System Using Extension-Based Subfolder Structuring.” ISBN 978-81-963764-7-5.
-              </p>
-            </article>
-          </li>
-
-          <li class="timeline-item" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <article class="timeline-card card">
-              <div class="timeline-head">
-                <span class="timeline-period">2024 – 2028</span>
-                <span class="status-badge status-badge--progress">Current</span>
-              </div>
-              <h3>B.E. Computer Science and Engineering</h3>
-              <p class="timeline-org">Jeppiaar Institute of Technology · Sunguvarchatram, Chennai</p>
-              <p class="timeline-body">
-                2024–2028 · Third year, ongoing · CGPA: 8.25
-              </p>
-            </article>
-          </li>
-
-          <li class="timeline-item" data-reveal>
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <article class="timeline-card card">
-              <div class="timeline-head">
-                <span class="timeline-period">Secondary Education</span>
-                <span class="status-badge">Completed</span>
-              </div>
-              <h3>St. Teresa’s Matric. Hr. Sec. School</h3>
-              <p class="timeline-org">Vazhukkamparai, Kanyakumari</p>
-              <p class="timeline-body">
-                Higher Secondary Certificate (HSC): 69% · Secondary School Leaving Certificate (SSLC): 75%
-              </p>
-            </article>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 8. Achievements, Certifications & Hackathons -->
-    <section id="achievements" class="section">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="section-kicker">06 &middot; Milestones</p>
-          <h2 class="section-title">Achievements, Certifications &amp; Hackathons</h2>
-          <p class="section-intro">
-            Research, training, and competition experience.
-          </p>
-        </header>
-
-        <div class="achievements-grid">
-          <article class="achievement-card card" data-reveal>
-            <div class="achievement-head">
-              <span class="status-badge">Conference Presentation</span>
-              <h3>Publication &amp; Research</h3>
-            </div>
-            <ul class="achievement-list">
-              <li>
-                <strong>Automated File Organisation and Categorization System Using Extension-Based Subfolder Structuring</strong>
-                <span>Presented at ICMIC-2024, Siddhartha Institute of Technology and Sciences, Hyderabad · November 2024 · ISBN 978-81-963764-7-5</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="achievement-card card" data-reveal>
-            <div class="achievement-head">
-              <span class="status-badge">Completed Training</span>
-              <h3>Certifications</h3>
-            </div>
-            <ul class="achievement-list">
-              <li>
-                <strong>Python Programming (3 courses)</strong>
-                <span>Infosys Springboard · Fundamentals, Strings, and Python Programming with Projects · 2025</span>
-              </li>
-              <li>
-                <strong>Space Science and Technology Awareness Training (START)</strong>
-                <span>ISRO / IIRS · 19.5 hours · 2025</span>
-              </li>
-              <li>
-                <strong>Ignite for Entrepreneurs – India</strong>
-                <span>Wadhwani Foundation · 42 hours · 2026</span>
-              </li>
-              <li>
-                <strong>Claude 101</strong>
-                <span>Anthropic Education · 2026</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="achievement-card card" data-reveal>
-            <div class="achievement-head">
-              <span class="status-badge">Competition Entries</span>
-              <h3>Hackathons &amp; Competitions</h3>
-            </div>
-            <ul class="achievement-list">
-              <li>
-                <strong>Smart India Hackathon 2026</strong>
-                <span>Hackathon / AI challenge &middot; 2026</span>
-              </li>
-              <li>
-                <strong>MSME</strong>
-                <span>Kaggle competition</span>
-              </li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Resume Section -->
-    <section id="resume" class="section section--tinted">
-      <div class="container">
-        <div class="resume-panel card" data-reveal>
-          <div class="resume-copy">
-            <p class="section-kicker">07 &middot; Curriculum Vitae</p>
-            <h2 class="section-title">Resume</h2>
-            <p>
-              View or download my resume with education, technical skills, academic projects, conference presentation, certifications, and internship objective.
-            </p>
-            <p class="resume-note">
-              Updated resume: <code>Stefaneo resume.pdf</code>
-            </p>
-          </div>
-
-          <div class="resume-actions">
-            <a class="btn btn-primary" href="assets/resume.pdf" download="Stefaneo_Resume.pdf">
-              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              Download Resume (PDF)
-            </a>
-            <a class="btn btn-secondary" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">
-              View PDF in Browser
-            </a>
+    <footer id="footer" class="s-footer target-section">
+      <div class="row">
+        <div class="column lg-12">
+          <div class="section-header light-on-dark" data-num="04">
+            <h2 class="text-display-title">Let’s Connect.</h2>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- 10. Contact Section -->
-    <section id="contact" class="section">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="section-kicker">08 &middot; Get in Touch</p>
-          <h2 class="section-title">Contact</h2>
-          <p class="section-intro">
-            Seeking software development, AI/ML, or data science internship opportunities.
-          </p>
-        </header>
+      <div class="row s-footer__content">
+        <div class="column xl-6 md-12 s-footer__block s-footer__about">
+          <p class="attention-getter">Seeking software development, AI/ML, or data science internship opportunities. Reach out to discuss roles, projects, or collaboration.</p>
+          <p><a href="mailto:stefaneojohn46@gmail.com">stefaneojohn46@gmail.com</a><br><a href="tel:+916374705198">+91 6374705198</a></p>
+        </div>
 
-        <div class="contact-grid">
-          <div class="contact-primary card" data-reveal>
-            <h3>Direct Email</h3>
-            <p>
-              The quickest way to reach me is via email. Clicking below opens your default mail client directly—no third-party form backend required.
-            </p>
-            <div class="contact-cta-row">
-              <a class="btn btn-primary" href="mailto:stefaneojohn46@gmail.com?subject=Portfolio%20Inquiry%20%E2%80%94%20AI%20Engineering">
-                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="2" y="4" width="20" height="16" rx="2"/>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                </svg>
-                Email: stefaneojohn46@gmail.com
-              </a>
-              <button
-                class="btn btn-secondary"
-                type="button"
-                id="copy-email-btn"
-                data-email="stefaneojohn46@gmail.com"
-              >
-                Copy Email Address
-              </button>
+        <div class="column xl-6 md-12 s-footer__block s-footer__site-links">
+          <div class="row">
+            <div class="column xl-6 md-6 tab-12">
+              <h3>Profiles</h3>
+              <ul class="link-list">
+                <li><a href="https://github.com/stefaneojohn" target="_blank" rel="noopener noreferrer">GitHub · stefaneojohn</a></li>
+                <li><a href="https://www.linkedin.com/in/stefaneoaroan" target="_blank" rel="noopener noreferrer">LinkedIn · stefaneoaroan</a></li>
+              </ul>
             </div>
-            <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
-          </div>
-
-          <div class="contact-links card" data-reveal>
-            <h3>Profiles &amp; Links</h3>
-            <ul class="social-list">
-              <li>
-                <a class="social-link" href="https://github.com/stefaneojohn" target="_blank" rel="noopener noreferrer">
-                  <span class="social-label">GitHub</span>
-                  <span class="social-handle">github.com/stefaneojohn</span>
-                </a>
-              </li>
-              <li>
-                <a class="social-link" href="https://www.linkedin.com/in/stefaneoaroan" target="_blank" rel="noopener noreferrer">
-                  <span class="social-label">LinkedIn</span>
-                  <span class="social-handle">linkedin.com/in/stefaneoaroan</span>
-                </a>
-              </li>
-              <li>
-                <a class="social-link" href="mailto:stefaneojohn46@gmail.com">
-                  <span class="social-label">Email</span>
-                  <span class="social-handle">stefaneojohn46@gmail.com</span>
-                </a>
-              </li>
-              <li>
-                <a class="social-link" href="tel:+916374705198">
-                  <span class="social-label">Phone</span>
-                  <span class="social-handle">+91 6374705198</span>
-                </a>
-              </li>
-            </ul>
+            <div class="column xl-6 md-6 tab-12">
+              <h3>Resume</h3>
+              <ul class="link-list">
+                <li><a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">View resume (PDF)</a></li>
+                <li><a href="assets/resume.pdf" download="Stefaneo_Resume.pdf">Download resume</a></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
-    </section>
-  </main>
 
-  <!-- 11. Professional Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <p class="footer-name">JJ STEFANEO</p>
-        <p class="footer-tagline">
-          Seeking Software Development, AI/ML &amp; Data Science Internships
-        </p>
+      <div class="row s-footer__buttons">
+        <div class="column xl-6 tab-12">
+          <a href="mailto:stefaneojohn46@gmail.com?subject=Internship%20Opportunity" class="btn btn--primary btn--large u-fullwidth">Email Me</a>
+        </div>
+        <div class="column xl-6 tab-12">
+          <a href="assets/resume.pdf" class="btn btn--stroke btn--large u-fullwidth" target="_blank" rel="noopener noreferrer">View Resume</a>
+        </div>
       </div>
 
-      <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#research">Interests</a>
-        <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="footer-bottom">
-        <p class="copyright">
-          &copy; <span id="current-year">2026</span> JJ STEFANEO. Built with semantic HTML5, CSS3, and Vanilla JavaScript.
-        </p>
-        <a class="footer-top-link" href="#top">Back to top &uarr;</a>
+      <div class="row s-footer__bottom">
+        <div class="column xl-6 lg-12">
+          <p class="ss-copyright"><span>© 2026 JJ STEFANEO</span></p>
+        </div>
+        <div class="column xl-6 lg-12">
+          <p class="ss-copyright">
+            <span>Design adapted from <a href="https://styleshout.com/">Hudson by StyleShout</a></span>
+            <span>Distributed by <a href="https://themewagon.com">ThemeWagon</a></span>
+          </p>
+        </div>
       </div>
-    </div>
-  </footer>
 
-  <button
-    type="button"
-    class="back-to-top"
-    id="back-to-top"
-    aria-label="Back to top"
-    hidden
-  >
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <polyline points="18 15 12 9 6 15"/>
-    </svg>
-  </button>
+      <div class="ss-go-top">
+        <a class="smoothscroll" title="Back to Top" href="#top" aria-label="Back to top">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.536 21.886a1.004 1.004 0 0 0 1.033-.064l13-9a1 1 0 0 0 0-1.644l-13-9A1 1 0 0 0 5 3v18a1 1 0 0 0 .536.886z"/></svg>
+        </a>
+        <span>Back To Top</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/plugins.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
