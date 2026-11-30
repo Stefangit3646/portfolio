@@ -12,7 +12,7 @@ A responsive personal portfolio for a Computer Science and Engineering student s
 
 ## Design and attribution
 
-The site adapts the Hudson HTML template by [StyleShout](https://styleshout.com/), distributed by [ThemeWagon](https://themewagon.com/). The original sample content has been replaced with portfolio information. The attribution link is retained in the site footer in accordance with the template terms.
+The site adapts the Hudson HTML template by [StyleShout](https://styleshout.com/). The original sample content has been replaced with portfolio information. The attribution link is retained in the site footer in accordance with the template terms.
 
 ## Project structure
 
