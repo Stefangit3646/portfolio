@@ -316,6 +316,48 @@
     }; // end ssMoveTo
 
 
+   /* contact form
+    * ------------------------------------------------------ */
+    const ssContactForm = function() {
+
+        const form = document.querySelector('#contact-form');
+        const status = document.querySelector('#contact-form-status');
+        const submitButton = form && form.querySelector('button[type="submit"]');
+
+        if (!(form && status && submitButton)) return;
+
+        form.addEventListener('submit', async function(event) {
+            event.preventDefault();
+            submitButton.disabled = true;
+            status.dataset.state = 'sending';
+            status.textContent = 'Sending your message...';
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(Object.fromEntries(new FormData(form)))
+                });
+
+                if (!response.ok) {
+                    throw new Error('The contact form request failed.');
+                }
+
+                form.reset();
+                status.dataset.state = 'success';
+                status.textContent = 'Thanks for your message. I’ll get back to you soon.';
+            } catch (error) {
+                console.error('Contact form submission failed.', error);
+                status.dataset.state = 'error';
+                status.textContent = 'Your message could not be sent. Please try again or email me directly.';
+            } finally {
+                submitButton.disabled = false;
+            }
+        });
+
+    }; // end ssContactForm
+
+
    /* Initialize
     * ------------------------------------------------------ */
     (function ssInit() {
@@ -328,6 +370,7 @@
         ssSwiper();
         ssAlertBoxes();
         ssMoveTo();
+        ssContactForm();
 
     })();
 
